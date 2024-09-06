@@ -1,6 +1,6 @@
 <?php
 
-namespace Concept24\Modules\Repositories;
+namespace Caffeinated\Modules\Repositories;
 
 use Illuminate\Support\Str;
 
@@ -213,17 +213,17 @@ class LocalRepository extends Repository
     {
         return $this->set($slug.'::enabled', false);
     }
-
+    
     /**
      * Get all modules by specified location
-     *
+     * 
      * @param string $location
-     *
+     * 
      * @return \Illuminate\Support\Collection
      */
     public function byLocation($location)
     {
-        $manifest = $this->getCachePath($location);
+        $manifest = $this->getCachePath($location); 
 
         return collect(json_decode($this->files->get($manifest), true));
     }

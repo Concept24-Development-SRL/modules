@@ -1,6 +1,6 @@
 <?php
 
-namespace Concept24\Modules\Contracts;
+namespace Caffeinated\Modules\Contracts;
 
 interface Repository
 {
@@ -148,12 +148,12 @@ interface Repository
      * @return bool
      */
     public function disable($slug);
-
+    
     /**
      * Get all modules by specified location
-     *
+     * 
      * @param string $location
-     *
+     * 
      * @return \Illuminate\Support\Collection
      */
     public function byLocation($location);

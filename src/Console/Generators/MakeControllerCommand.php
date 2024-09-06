@@ -1,9 +1,9 @@
 <?php
 
-namespace Concept24\Modules\Console\Generators;
+namespace Caffeinated\Modules\Console\Generators;
 
 use Symfony\Component\Console\Input\InputOption;
-use modules\src\Console\GeneratorCommand;
+use Caffeinated\Modules\Console\GeneratorCommand;
 
 class MakeControllerCommand extends GeneratorCommand
 {
@@ -51,7 +51,7 @@ class MakeControllerCommand extends GeneratorCommand
      *
      * @param string $rootNamespace
      * @return string
-     * @throws \Concept24\Modules\Exceptions\ModuleNotFoundException
+     * @throws \Caffeinated\Modules\Exceptions\ModuleNotFoundException
      */
     protected function getDefaultNamespace($rootNamespace)
     {

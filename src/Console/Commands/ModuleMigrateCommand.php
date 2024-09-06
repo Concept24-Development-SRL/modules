@@ -1,13 +1,13 @@
 <?php
 
-namespace Concept24\Modules\Console\Commands;
+namespace Caffeinated\Modules\Console\Commands;
 
 use Illuminate\Support\Arr;
 use Illuminate\Console\Command;
 use Illuminate\Console\ConfirmableTrait;
-use Concept24\Modules\RepositoryManager;
+use Caffeinated\Modules\RepositoryManager;
 use Illuminate\Database\Migrations\Migrator;
-use Concept24\Modules\Repositories\Repository;
+use Caffeinated\Modules\Repositories\Repository;
 use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Input\InputArgument;
 
@@ -68,7 +68,7 @@ class ModuleMigrateCommand extends Command
     }
 
     /**
-     * @param \Concept24\Modules\Repositories\Repository $repository
+     * @param \Caffeinated\Modules\Repositories\Repository $repository
      * @return mixed|void
      */
     protected function migrate(Repository $repository)

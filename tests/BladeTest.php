@@ -1,6 +1,6 @@
 <?php
 
-namespace Concept24\Modules\Tests;
+namespace Caffeinated\Modules\Tests;
 
 class BladeTest extends BaseTestCase
 {

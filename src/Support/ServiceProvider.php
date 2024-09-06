@@ -1,6 +1,6 @@
 <?php
 
-namespace Concept24\Modules\Support;
+namespace Caffeinated\Modules\Support;
 
 use SplFileInfo;
 use Symfony\Component\Finder\Finder;
@@ -104,7 +104,7 @@ class ServiceProvider extends IlluminateServiceProvider
         if ($nested = trim(str_replace($configPath, '', $directory), DIRECTORY_SEPARATOR)) {
             $nested = str_replace(DIRECTORY_SEPARATOR, '.', $nested).'.';
         }
-
+        
         return $nested;
     }
 }

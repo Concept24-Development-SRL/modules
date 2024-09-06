@@ -1,9 +1,9 @@
 <?php
 
-namespace Concept24\Modules\Tests\Commands\Generators;
+namespace Caffeinated\Modules\Tests\Commands\Generators;
 
 use Spatie\Snapshots\MatchesSnapshots;
-use Concept24\Modules\Tests\BaseTestCase;
+use Caffeinated\Modules\Tests\BaseTestCase;
 
 class CommandMakeModuleTest extends BaseTestCase
 {

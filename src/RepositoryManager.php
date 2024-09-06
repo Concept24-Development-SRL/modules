@@ -1,11 +1,11 @@
 <?php
 
-namespace Concept24\Modules;
+namespace Caffeinated\Modules;
 
 use Exception;
 use Illuminate\Foundation\Application;
-use Concept24\Modules\Repositories\Repository;
-use Concept24\Modules\Exceptions\ModuleNotFoundException;
+use Caffeinated\Modules\Repositories\Repository;
+use Caffeinated\Modules\Exceptions\ModuleNotFoundException;
 
 class RepositoryManager
 {
@@ -96,7 +96,7 @@ class RepositoryManager
     }
 
     /**
-     * @return \Concept24\Modules\Repositories\Repository[]
+     * @return \Caffeinated\Modules\Repositories\Repository[]
      */
     public function repositories()
     {
@@ -105,7 +105,7 @@ class RepositoryManager
 
     /**
      * @param string $location
-     * @return \Concept24\Modules\Repositories\Repository
+     * @return \Caffeinated\Modules\Repositories\Repository
      * @throws \Exception
      */
     protected function repository($location = null)

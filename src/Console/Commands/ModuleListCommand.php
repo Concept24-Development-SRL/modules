@@ -1,9 +1,9 @@
 <?php
 
-namespace Concept24\Modules\Console\Commands;
+namespace Caffeinated\Modules\Console\Commands;
 
 use Illuminate\Console\Command;
-use Concept24\Modules\Repositories\Repository;
+use Caffeinated\Modules\Repositories\Repository;
 
 class ModuleListCommand extends Command
 {

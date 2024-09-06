@@ -1,12 +1,12 @@
 <?php
 
-namespace Concept24\Modules;
+namespace Caffeinated\Modules;
 
 use Illuminate\Support\ServiceProvider;
-use Concept24\Modules\Contracts\Repository;
-use Concept24\Modules\Providers\BladeServiceProvider;
-use Concept24\Modules\Providers\ConsoleServiceProvider;
-use Concept24\Modules\Providers\GeneratorServiceProvider;
+use Caffeinated\Modules\Contracts\Repository;
+use Caffeinated\Modules\Providers\BladeServiceProvider;
+use Caffeinated\Modules\Providers\ConsoleServiceProvider;
+use Caffeinated\Modules\Providers\GeneratorServiceProvider;
 
 class ModulesServiceProvider extends ServiceProvider
 {
@@ -14,7 +14,7 @@ class ModulesServiceProvider extends ServiceProvider
      * @var bool Indicates if loading of the provider is deferred.
      */
     protected $defer = false;
-
+    
     /**
      * Bootstrap the provided services.
      */
@@ -57,7 +57,7 @@ class ModulesServiceProvider extends ServiceProvider
 
     /**
      * Register compilable code.
-     *
+     * 
      * @return array
      */
     public static function compiles()

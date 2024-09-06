@@ -1,6 +1,6 @@
 <?php
 
-namespace Concept24\Modules\Console\Generators;
+namespace Caffeinated\Modules\Console\Generators;
 
 use Illuminate\Console\Command;
 use Symfony\Component\Console\Input\InputOption;

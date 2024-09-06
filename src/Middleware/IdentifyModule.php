@@ -1,21 +1,21 @@
 <?php
 
-namespace Concept24\Modules\Middleware;
+namespace Caffeinated\Modules\Middleware;
 
-use Concept24\Modules\RepositoryManager;
+use Caffeinated\Modules\RepositoryManager;
 use Closure;
 
 class IdentifyModule
 {
     /**
-     * @var Concept24\Modules
+     * @var Caffeinated\Modules
      */
     protected $module;
 
     /**
      * Create a new IdentifyModule instance.
      *
-     * @param Concept24\Modules $module
+     * @param Caffeinated\Modules $module
      */
     public function __construct(RepositoryManager $module)
     {

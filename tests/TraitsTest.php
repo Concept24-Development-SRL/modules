@@ -1,6 +1,6 @@
 <?php
 
-namespace Concept24\Modules\Tests;
+namespace Caffeinated\Modules\Tests;
 
 class TraitsTest extends BaseTestCase
 {
@@ -27,7 +27,7 @@ class TraitsTest extends BaseTestCase
 
 class DummyModelWithTraits
 {
-    use \Concept24\Modules\Traits\MigrationTrait;
+    use \Caffeinated\Modules\Traits\MigrationTrait;
 }
 
 class DummyModelWithoutTraits

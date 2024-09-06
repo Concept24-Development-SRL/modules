@@ -1,4 +1,4 @@
-# Concept24 Modules
+# Caffeinated Modules
 [![Source](https://img.shields.io/badge/source-caffeinated/modules-blue.svg?style=flat-square)](https://github.com/caffeinated/modules)
 [![Latest Stable Version](https://poser.pugx.org/caffeinated/modules/v/stable?format=flat-square)](https://packagist.org/packages/caffeinated/modules)
 [![License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square)](https://tldrlegal.com/license/mit-license)
@@ -14,14 +14,14 @@ You will find user friendly and updated documentation on the [Caffeinated websit
 Simply install the package through Composer. From here the package will automatically register its service provider and `Module` facade.
 
 ```
-composer require concept24/modules
+composer require caffeinated/modules
 ```
 
 ### Config
 To publish the config file, run the following:
 
 ```
-php artisan vendor:publish --provider="Concept24\Modules\ModulesServiceProvider" --tag="config"
+php artisan vendor:publish --provider="Caffeinated\Modules\ModulesServiceProvider" --tag="config"
 ```
 
 ## Changelog

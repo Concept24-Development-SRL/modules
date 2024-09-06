@@ -1,10 +1,10 @@
 <?php
 
-namespace Concept24\Modules\Repositories;
+namespace Caffeinated\Modules\Repositories;
 
 use Exception;
 use Illuminate\Support\Str;
-use Concept24\Modules\Contracts\Repository as RepositoryContract;
+use Caffeinated\Modules\Contracts\Repository as RepositoryContract;
 use Illuminate\Config\Repository as Config;
 use Illuminate\Filesystem\Filesystem;
 

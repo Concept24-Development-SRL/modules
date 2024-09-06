@@ -1,6 +1,6 @@
 <?php
 
-namespace Concept24\Modules\Facades;
+namespace Caffeinated\Modules\Facades;
 
 use Illuminate\Support\Facades\Facade;
 

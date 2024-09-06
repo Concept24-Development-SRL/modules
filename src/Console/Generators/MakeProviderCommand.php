@@ -1,8 +1,8 @@
 <?php
 
-namespace Concept24\Modules\Console\Generators;
+namespace Caffeinated\Modules\Console\Generators;
 
-use modules\src\Console\GeneratorCommand;
+use Caffeinated\Modules\Console\GeneratorCommand;
 
 class MakeProviderCommand extends GeneratorCommand
 {

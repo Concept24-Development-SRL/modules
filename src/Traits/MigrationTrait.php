@@ -1,6 +1,6 @@
 <?php
 
-namespace Concept24\Modules\Traits;
+namespace Caffeinated\Modules\Traits;
 
 trait MigrationTrait
 {

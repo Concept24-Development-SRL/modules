@@ -1,8 +1,8 @@
 <?php
 
-namespace Concept24\Modules\Tests\Commands\Commands;
+namespace Caffeinated\Modules\Tests\Commands\Commands;
 
-use Concept24\Modules\Tests\BaseTestCase;
+use Caffeinated\Modules\Tests\BaseTestCase;
 
 class CommandModuleDisableTest extends BaseTestCase
 {

@@ -1,9 +1,9 @@
 <?php
 
-namespace Concept24\Modules\Console\Generators;
+namespace Caffeinated\Modules\Console\Generators;
 
 use Illuminate\Support\Str;
-use modules\src\Console\GeneratorCommand;
+use Caffeinated\Modules\Console\GeneratorCommand;
 
 class MakeModelCommand extends GeneratorCommand
 {

@@ -2,8 +2,7 @@
 
 namespace DummyNamespace\Providers;
 
-use Concept24\Modules\Support\ServiceProvider;
-use modules\resources\stubs\module\Providers\RouteServiceProvider;
+use Caffeinated\Modules\Support\ServiceProvider;
 
 class DummyProvider extends ServiceProvider
 {

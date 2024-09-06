@@ -1,6 +1,6 @@
 <?php
 
-namespace Concept24\Modules\Exceptions;
+namespace Caffeinated\Modules\Exceptions;
 
 class ModuleNotFoundException extends \Exception
 {
