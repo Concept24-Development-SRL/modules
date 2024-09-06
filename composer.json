@@ -1,0 +1,50 @@
+{
+    "name": "concept24/modules",
+    "description": "Laravel Modules",
+    "keywords": ["modules", "laravel", "concept24"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mircea Stoica",
+            "email": "mircea.stoica@concept24.ro"
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require": {
+        "php": "^7.2|^8.0",
+        "illuminate/support": "^6.0|^7.0|^8.0|^9.0"
+    },
+    "require-dev": {
+        "mockery/mockery": "^1.0",
+        "phpunit/phpunit": "^7.5|^8.0",
+        "orchestra/testbench": "^4.0",
+        "spatie/phpunit-snapshot-assertions": "^2.0"
+    },
+    "autoload": {
+        "files": [
+            "src/Support/helpers.php"
+        ],
+        "psr-4": {
+            "Concept24\\Modules\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Concept24\\Modules\\Tests\\": "tests"
+        }
+    },
+    "suggest": {
+        "wikimedia/composer-merge-plugin": "Allows the ability to create and merge composer.json files for your individual modules for module-specific dependency management."
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Concept24\\Modules\\ModulesServiceProvider"
+            ],
+            "aliases": {
+                "Module": "Concept24\\Modules\\Facades\\Module"
+            }
+        }
+    }
+}
