@@ -1,20 +1,20 @@
 {
     "name": "concept24/modules",
-    "description": "Laravel Modules",
+    "description": "C24CMS - Modules",
     "keywords": ["modules", "laravel", "caffeinated"],
     "license": "MIT",
     "authors": [
         {
-            "name": "Shea Lewis",
-            "email": "shea.lewis89@gmail.com"
+            "name": "C24CMS",
+            "email": ""
         }
     ],
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
         "php": "^7.2|^8.0",
-        "illuminate/support": "^6.0|^7.0|^8.0|^9.0",
-        "laravel/framework": "^9"
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0",
+        "laravel/framework": "^8.0|^9.0|^10.0|^11.0"
     },
     "require-dev": {
         "mockery/mockery": "^1.0",
