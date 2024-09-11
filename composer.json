@@ -3,12 +3,6 @@
     "description": "C24CMS - Modules",
     "keywords": ["modules", "laravel", "caffeinated"],
     "license": "MIT",
-    "authors": [
-        {
-            "name": "C24CMS",
-            "email": ""
-        }
-    ],
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
